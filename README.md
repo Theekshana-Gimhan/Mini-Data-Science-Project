@@ -17,30 +17,35 @@ By understanding which channels, target audiences, and campaign types yield the 
 - [x] Download and load the Nykaa Marketing Dataset.
 - [x] Perform initial data inspection (Shape, Info, Missing Values).
 
-### Phase 2: Data Preprocessing & Cleaning 🔄
-- [ ] Convert `Date` columns to datetime objects and extract seasonal features (Month, Day).
-- [ ] Feature Engineering: Calculate `Num_Channels` from the comma-separated strings.
-- [ ] Encode categorical variables using One-Hot Encoding.
-- [ ] Handle outliers and scale numerical features for machine learning.
+### Phase 2: Data Preprocessing & Cleaning ✅
+- [x] Convert the `Date` column to datetime objects.
+- [x] Feature Engineering: Calculate `Num_Channels` from the comma-separated strings.
+- [x] Encode categorical variables using One-Hot Encoding.
+- [x] Inspect ROI outliers with a box plot and scale numerical features for machine learning.
 
-### Phase 3: Exploratory Data Analysis (EDA) 📊
-- [ ] Generate correlation heatmaps to identify key relationships.
-- [ ] Visualize ROI distribution across different `Campaign_Type` and `Target_Audience`.
-- [ ] Perform **Principal Component Analysis (PCA)** to reduce dimensionality while retaining 95% variance.
+### Phase 3: Exploratory Data Analysis (EDA) ✅
+- [x] Generate correlation heatmaps to identify key relationships.
+- [x] Visualize average ROI by `Campaign_Type` and the distribution of `Target_Audience`.
+- [x] Perform **Principal Component Analysis (PCA)** and plot explained variance on a scree plot.
 
-### Phase 4: Machine Learning Modeling 🤖
+### Phase 4: Machine Learning Modeling ✅
 Develop and compare three regression models:
 1. **Linear Regression:** Establishing a baseline performance.
 2. **Random Forest Regressor:** Capturing non-linear relationships and feature importance.
 3. **Neural Networks (MLP):** Using deep learning to optimize predictions.
 
-### Phase 5: Evaluation & Validation 📏
-- [ ] Evaluate models using metrics: Mean Absolute Error (MAE), Mean Squared Error (MSE), and R² Score.
-- [ ] Compare performance across all three models to identify the best predictor.
+### Phase 5: Evaluation & Validation ✅
+- [x] Evaluate models using metrics: Mean Absolute Error (MAE), Mean Squared Error (MSE), and R² Score.
+- [x] Compare performance across all three models to identify the best predictor (Random Forest).
 
-### Phase 6: Reporting & Reflection 📝
-- [ ] Compile findings into a final case study report.
-- [ ] Reflect on the business impact for **MAD LABS** and SaaS products like Simpala HR.
+### Phase 6: Reporting ✅
+- [x] Compile findings into a final case study report (`DS final report.pdf`, source in `report.tex`).
+
+### Future Work
+- Extract seasonal features (month, day of week) from `Date`.
+- Treat ROI outliers (capping or removal) and measure the effect on model accuracy.
+- Use PCA-reduced features (95% variance) as model input and compare against the full feature set.
+- Reflect on the business impact for **MAD LABS** and SaaS products like Simpala HR.
 
 ---
 
