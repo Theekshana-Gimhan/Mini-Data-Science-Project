@@ -1,7 +1,7 @@
 # Nykaa Marketing Campaign Performance Analysis 💄📈
 
 ## Project Overview
-This project focuses on analyzing real-world marketing campaign data from Nykaa to predict and optimize campaign success. As part of **MAD LABS'** transition into a SaaS-focused IT company, this study aims to build a robust predictive model for **Return on Investment (ROI)** and **Conversion Rates**.
+This project focuses on analyzing simulated marketing campaign data for Nykaa to predict and optimize campaign success. As part of **MAD LABS'** transition into a SaaS-focused IT company, this study aims to build a robust predictive model for **Return on Investment (ROI)** and **Conversion Rates**.
 
 By understanding which channels, target audiences, and campaign types yield the highest returns, we can provide data-driven insights to optimize marketing spend.
 
@@ -46,5 +46,19 @@ Develop and compare three regression models:
 
 ## Tech Stack
 - **Language:** Python 3.x
-- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow
 - **Version Control:** Git & GitHub
+
+---
+
+## Data Source
+
+`nykaa_campaign_data.csv` comes from the [Multi-Brand Marketing Campaign Performance Dataset](https://www.kaggle.com/datasets/sshriya08/multi-brand-marketing-campaign-performance-dataset) by Shriyaa Srivastav on Kaggle, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The data is synthetically generated for education and portfolio use. It does not represent Nykaa's actual campaign or financial data.
+
+`cleaned_campaign_data.csv` is derived from it by the preprocessing in `campaign_analysis.py`.
+
+## License
+
+The code and report in this repository are under the MIT License (see `LICENSE`). The datasets are not covered by it and remain under CC BY 4.0, as described above.
