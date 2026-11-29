@@ -45,7 +45,7 @@ Develop and compare three regression models:
 - Extract seasonal features (month, day of week) from `Date`.
 - Treat ROI outliers (capping or removal) and measure the effect on model accuracy.
 - Use PCA-reduced features (95% variance) as model input and compare against the full feature set.
-- Reflect on the business impact for **MAD LABS** and SaaS products like Simpala HR.
+- Reflect on the business impact for **MAD LABS** and its SaaS products.
 
 ---
 
